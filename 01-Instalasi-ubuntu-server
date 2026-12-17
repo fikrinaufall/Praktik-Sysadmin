@@ -1,1 +1,29 @@
+# Instalasi Ubuntu Server 24.04 LTS
 
+## Tujuan
+Melakukan instalasi sistem operasi Ubuntu Server sebagai lingkungan praktik Linux System Administration.
+
+## Perangkat dan Software
+- Laptop Windows
+- Oracle VirtualBox
+- Ubuntu Server 24.04 LTS
+- RAM Virtual Machine: 4 GB
+- CPU: 2 Core
+- Storage: 40 GB
+
+## Tahapan Praktik
+1. Mengunduh file ISO Ubuntu Server 24.04 LTS.
+2. Membuat virtual machine di VirtualBox.
+3. Mengatur RAM, CPU, dan virtual disk.
+4. Melakukan instalasi Ubuntu Server.
+5. Membuat akun pengguna.
+6. Melakukan login ke Ubuntu Server.
+
+## Hasil
+Ubuntu Server 24.04 LTS berhasil diinstal dan dapat digunakan untuk praktik administrasi sistem Linux.
+
+## Dokumentasi
+Screenshot proses instalasi dan login Ubuntu Server akan ditambahkan di bagian ini.
+
+## Status
+Completed.
